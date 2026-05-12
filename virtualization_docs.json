@@ -1,0 +1,294 @@
+{
+  "virtualization_bookshelf": {
+    "metadata": {
+      "title": "Virtualization Documentation Bookshelf",
+      "description": "Curated collection of public virtualization documentation",
+      "last_updated": "2026-05-01",
+      "categories": [
+        "Hypervisors",
+        "Container Technologies",
+        "Orchestration",
+        "Management Tools",
+        "Cloud Virtualization"
+      ]
+    },
+    "documentation": {
+      "hypervisors": [
+        {
+          "name": "KVM (Kernel-based Virtual Machine)",
+          "description": "Linux kernel virtualization infrastructure",
+          "links": {
+            "official_docs": "https://www.linux-kvm.org/page/Documents",
+            "kernel_docs": "https://www.kernel.org/doc/html/latest/virt/kvm/",
+            "redhat_guide": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_and_managing_virtualization/"
+          },
+          "topics": ["full virtualization", "paravirtualization", "hardware acceleration"]
+        },
+        {
+          "name": "QEMU",
+          "description": "Generic machine emulator and virtualizer",
+          "links": {
+            "official_docs": "https://www.qemu.org/documentation/",
+            "wiki": "https://wiki.qemu.org/Main_Page",
+            "user_guide": "https://qemu.readthedocs.io/en/latest/"
+          },
+          "topics": ["emulation", "virtualization", "system emulation"]
+        },
+        {
+          "name": "Xen",
+          "description": "Type-1 hypervisor for x86 virtualization",
+          "links": {
+            "official_docs": "https://wiki.xenproject.org/wiki/Category:Developers",
+            "admin_guide": "https://wiki.xenproject.org/wiki/Xen_Project_Software_Overview",
+            "user_manual": "https://xenbits.xen.org/docs/"
+          },
+          "topics": ["paravirtualization", "dom0", "domU"]
+        },
+        {
+          "name": "VirtualBox",
+          "description": "Oracle's x86 and AMD64/Intel64 virtualization product",
+          "links": {
+            "official_docs": "https://www.virtualbox.org/wiki/Documentation",
+            "user_manual": "https://www.virtualbox.org/manual/UserManual.html",
+            "technical_docs": "https://www.virtualbox.org/wiki/Technical_documentation"
+          },
+          "topics": ["desktop virtualization", "cross-platform", "guest additions"]
+        },
+        {
+          "name": "VMware",
+          "description": "Enterprise virtualization platform",
+          "links": {
+            "vmware_docs": "https://docs.vmware.com/",
+            "esxi_docs": "https://docs.vmware.com/en/VMware-vSphere/index.html",
+            "workstation_docs": "https://docs.vmware.com/en/VMware-Workstation-Pro/index.html"
+          },
+          "topics": ["vSphere", "ESXi", "vCenter", "vMotion"]
+        },
+        {
+          "name": "Microsoft Hyper-V",
+          "description": "Windows native hypervisor",
+          "links": {
+            "official_docs": "https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/",
+            "server_docs": "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-on-windows-server",
+            "technet": "https://learn.microsoft.com/en-us/virtualization/"
+          },
+          "topics": ["Windows virtualization", "live migration", "replica"]
+        }
+      ],
+      "management_tools": [
+        {
+          "name": "libvirt",
+          "description": "Virtualization API and management toolkit",
+          "links": {
+            "official_docs": "https://libvirt.org/docs.html",
+            "api_reference": "https://libvirt.org/html/index.html",
+            "wiki": "https://wiki.libvirt.org/"
+          },
+          "topics": ["virsh", "API", "VM management"]
+        },
+        {
+          "name": "virt-manager",
+          "description": "Desktop UI for managing VMs via libvirt",
+          "links": {
+            "official_site": "https://virt-manager.org/",
+            "documentation": "https://github.com/virt-manager/virt-manager/tree/main/man"
+          },
+          "topics": ["GUI management", "virtual machine manager"]
+        },
+        {
+          "name": "oVirt",
+          "description": "Open-source virtualization management platform",
+          "links": {
+            "official_docs": "https://www.ovirt.org/documentation/",
+            "installation_guide": "https://www.ovirt.org/documentation/installing_ovirt_as_a_standalone_manager_with_local_databases/",
+            "admin_guide": "https://www.ovirt.org/documentation/administration_guide/"
+          },
+          "topics": ["datacenter virtualization", "KVM management"]
+        },
+        {
+          "name": "Proxmox VE",
+          "description": "Open-source virtualization platform",
+          "links": {
+            "official_docs": "https://pve.proxmox.com/pve-docs/",
+            "wiki": "https://pve.proxmox.com/wiki/Main_Page",
+            "api_docs": "https://pve.proxmox.com/pve-docs/api-viewer/"
+          },
+          "topics": ["KVM", "LXC", "web interface", "clustering"]
+        }
+      ],
+      "containers": [
+        {
+          "name": "Docker",
+          "description": "Container platform for developing and running applications",
+          "links": {
+            "official_docs": "https://docs.docker.com/",
+            "get_started": "https://docs.docker.com/get-started/",
+            "reference": "https://docs.docker.com/reference/"
+          },
+          "topics": ["containerization", "Docker Engine", "Dockerfile", "Docker Compose"]
+        },
+        {
+          "name": "Podman",
+          "description": "Daemonless container engine",
+          "links": {
+            "official_docs": "https://docs.podman.io/",
+            "tutorials": "https://github.com/containers/podman/tree/main/docs/tutorials",
+            "getting_started": "https://podman.io/get-started"
+          },
+          "topics": ["rootless containers", "Docker alternative", "OCI"]
+        },
+        {
+          "name": "LXC/LXD",
+          "description": "Linux containers system",
+          "links": {
+            "lxc_docs": "https://linuxcontainers.org/lxc/documentation/",
+            "lxd_docs": "https://linuxcontainers.org/lxd/docs/latest/",
+            "getting_started": "https://linuxcontainers.org/lxd/getting-started-cli/"
+          },
+          "topics": ["system containers", "Linux containers"]
+        },
+        {
+          "name": "containerd",
+          "description": "Industry-standard container runtime",
+          "links": {
+            "official_docs": "https://containerd.io/docs/",
+            "getting_started": "https://github.com/containerd/containerd/blob/main/docs/getting-started.md"
+          },
+          "topics": ["container runtime", "CNCF", "OCI"]
+        }
+      ],
+      "orchestration": [
+        {
+          "name": "Kubernetes",
+          "description": "Container orchestration platform",
+          "links": {
+            "official_docs": "https://kubernetes.io/docs/",
+            "concepts": "https://kubernetes.io/docs/concepts/",
+            "tutorials": "https://kubernetes.io/docs/tutorials/",
+            "reference": "https://kubernetes.io/docs/reference/"
+          },
+          "topics": ["container orchestration", "pods", "services", "deployments"]
+        },
+        {
+          "name": "OpenShift",
+          "description": "Kubernetes platform by Red Hat",
+          "links": {
+            "official_docs": "https://docs.openshift.com/",
+            "container_platform": "https://docs.openshift.com/container-platform/latest/welcome/index.html"
+          },
+          "topics": ["enterprise Kubernetes", "PaaS"]
+        },
+        {
+          "name": "Apache Mesos",
+          "description": "Distributed systems kernel",
+          "links": {
+            "official_docs": "https://mesos.apache.org/documentation/latest/",
+            "getting_started": "https://mesos.apache.org/gettingstarted/"
+          },
+          "topics": ["cluster management", "resource scheduling"]
+        }
+      ],
+      "cloud_virtualization": [
+        {
+          "name": "OpenStack",
+          "description": "Cloud computing platform",
+          "links": {
+            "official_docs": "https://docs.openstack.org/",
+            "install_guide": "https://docs.openstack.org/install/",
+            "user_docs": "https://docs.openstack.org/user/"
+          },
+          "topics": ["IaaS", "cloud infrastructure", "Nova", "Neutron"]
+        },
+        {
+          "name": "AWS EC2",
+          "description": "Amazon Elastic Compute Cloud",
+          "links": {
+            "official_docs": "https://docs.aws.amazon.com/ec2/",
+            "user_guide": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/",
+            "api_reference": "https://docs.aws.amazon.com/AWSEC2/latest/APIReference/"
+          },
+          "topics": ["cloud VMs", "instances", "AMI"]
+        },
+        {
+          "name": "Azure Virtual Machines",
+          "description": "Microsoft Azure compute service",
+          "links": {
+            "official_docs": "https://learn.microsoft.com/en-us/azure/virtual-machines/",
+            "linux_vms": "https://learn.microsoft.com/en-us/azure/virtual-machines/linux/",
+            "windows_vms": "https://learn.microsoft.com/en-us/azure/virtual-machines/windows/"
+          },
+          "topics": ["Azure VMs", "cloud infrastructure"]
+        },
+        {
+          "name": "Google Compute Engine",
+          "description": "Google Cloud virtual machines",
+          "links": {
+            "official_docs": "https://cloud.google.com/compute/docs",
+            "quickstart": "https://cloud.google.com/compute/docs/quickstart"
+          },
+          "topics": ["GCP VMs", "instances"]
+        }
+      ],
+      "networking": [
+        {
+          "name": "Open vSwitch",
+          "description": "Production quality virtual switch",
+          "links": {
+            "official_docs": "https://docs.openvswitch.org/",
+            "getting_started": "https://docs.openvswitch.org/en/latest/intro/install/"
+          },
+          "topics": ["virtual networking", "SDN", "network virtualization"]
+        },
+        {
+          "name": "Linux Bridge",
+          "description": "Linux kernel network bridging",
+          "links": {
+            "kernel_docs": "https://www.kernel.org/doc/Documentation/networking/bridge.txt",
+            "wiki": "https://wiki.linuxfoundation.org/networking/bridge"
+          },
+          "topics": ["network bridges", "virtual networking"]
+        }
+      ],
+      "storage": [
+        {
+          "name": "Ceph",
+          "description": "Distributed storage system",
+          "links": {
+            "official_docs": "https://docs.ceph.com/",
+            "architecture": "https://docs.ceph.com/en/latest/architecture/"
+          },
+          "topics": ["distributed storage", "RBD", "object storage"]
+        },
+        {
+          "name": "GlusterFS",
+          "description": "Scalable network filesystem",
+          "links": {
+            "official_docs": "https://docs.gluster.org/",
+            "quick_start": "https://docs.gluster.org/en/latest/Quick-Start-Guide/Quickstart/"
+          },
+          "topics": ["distributed filesystem", "storage virtualization"]
+        }
+      ],
+      "security": [
+        {
+          "name": "SELinux for Virtualization",
+          "description": "Security-Enhanced Linux for VMs",
+          "links": {
+            "redhat_guide": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/using_selinux/",
+            "libvirt_selinux": "https://libvirt.org/kbase/launch_security_sev.html"
+          },
+          "topics": ["VM security", "mandatory access control"]
+        },
+        {
+          "name": "AppArmor",
+          "description": "Linux security module",
+          "links": {
+            "official_wiki": "https://gitlab.com/apparmor/apparmor/-/wikis/home",
+            "ubuntu_guide": "https://ubuntu.com/server/docs/apparmor"
+          },
+          "topics": ["container security", "VM isolation"]
+        }
+      ]
+    }
+  }
+}
